@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        .img-formulario {
+            border-right: 1px solid #000;
+        }
+    </style>
+</head>
+
+<body class="container">
+
+    <form class="row mt-5">
+        <div class="col-md-6 d-flex justify-content-center img-formulario">
+            <img  src="lucario.jpg" alt="lucario">
+        </div>
+        <div class="col-md-6">
+            <div>
+                <label for="name" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="name" placeholder="Juan">
+            </div>
+            <div>
+                <label for="lastname" class="form-label">Apellido</label>
+                <input type="text" class="form-control" id="lastname" placeholder="Perez">
+            </div>
+            <div>
+                <label for="color" class="form-label">Color</label>
+                <input type="color" class="form-control" id="color">
+            </div>
+            <div>
+                <label for="date" class="form-label">Fecha</label>
+                <input type="date" class="form-control" id="date">
+            </div>
+            <button type="button" class="btn btn-primary mt-2">Enviar</button>
+        </div>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
